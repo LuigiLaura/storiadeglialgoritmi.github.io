@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://storiadeglialgoritmi.com/sitemap.xml
